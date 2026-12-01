@@ -1,3 +1,6 @@
+## Code developed by Mercury Ming, debugged with CoPilot University of Waterloo 
+
+
 import gymnasium as gym
 import numpy as np
 import matplotlib.pyplot as plt
@@ -13,7 +16,7 @@ def training(env, epochs, max_steps, learn_rate, discount, epsilon, epsilon_deca
 
 
     for e in range(epochs):
-        state, _ = env.reset()
+        state, _ = env.reset(seed=42)
 
         for _ in range(max_steps):
             if np.random.uniform(0, 1) < epsilon: 
