@@ -16,7 +16,7 @@ def training(env, epochs, max_steps, learn_rate, discount, epsilon, epsilon_deca
 
 
     for e in range(epochs):
-        state, _ = env.reset(seed=42)
+        state, _ = env.reset(seed = 42)
 
         for _ in range(max_steps):
             if np.random.uniform(0, 1) < epsilon: 
@@ -83,7 +83,7 @@ def fl_plot(success_log):
 ## HUMAN RENDER DEMO
 def demo(env_name, Q):
     env = gym.make(env_name, is_slippery = False, render_mode = "human")
-    state, _ = env.reset()
+    state, _ = env.reset(seed = 42)
 
     done = False
 
